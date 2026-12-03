@@ -1,0 +1,183 @@
+{
+  "biblioteca": {
+    "nombre": "Bibleoteca Municipal de Isabel de Villena",
+    "fundacion": 2003,
+    "direccion": {
+      "calle": "Calle San Antonio 18",
+      "ciudad": "Alzira",
+      "codigoPostal": "46600",
+      "coordenadas": {
+        "lat": 39.151,
+        "Ing": -0.435
+      }
+    },
+    "configuracion": {
+      "horarioApertura": "10:00",
+      "horarioCierre": "20:00",
+      "diasPrestamo": 30,
+      "abiertaFestivos": false
+    },
+    "bibliotecarios": [
+      {
+        "id": 1,
+        "nombre": "Sergi Ribera",
+        "seccion": "Sala de estudio",
+        "numeroEmpleado": "B-3001",
+        "turnos": ["martes", "jueves"],
+        "contacto": {
+          "email": "sergi.ribera@bibliotecaalzira.es",
+          "telefono": "+34 600 210 223"
+        }
+      },
+      {
+        "id": 2,
+        "nombre": "Pilar Navarro",
+        "seccion": "Mediateca",
+        "numeroEmpleado": "B-3002",
+        "turnos": ["lunes", "miercoles"],
+        "contacto": {
+          "email": "pilar.navarro@bibliotecaalzira.es",
+          "telefono": "+34 600 313 414"
+        }
+      },
+      {
+        "id": 3,
+        "nombre": "Joan Escriva",
+        "seccion": "Coleccion valenciana",
+        "numeroEmpleado": "B-3003",
+        "turnos": ["martes", "jueves", "viernes"],
+        "contacto": {
+          "email": "joan.escriva@bibliotecaalzira.es",
+          "telefono": "+34 600 515 616"
+        }
+      }
+    ],
+    "socios": [
+      {
+        "id": 1,
+        "nombre": "Sergio Montoliu",
+        "fechaNacimiento": "2013-11-08",
+        "carnet": {
+          "tipo": null,
+          "numero": null
+        },
+        "intereses": ["naturaleza", "aventura"],
+        "historial": [
+          {
+            "fecha": "2026-03-02",
+            "genero": "Naturaleza",
+            "libro": {
+              "titulo": "Huellas en el barro",
+              "autor": "Lidia Navarro",
+              "paginas": 64
+            }
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "nombre": "Amparo Cervera",
+        "fechaNacimiento": "1946-03-30",
+        "carnet": {
+          "tipo": "Senior",
+          "numero": "SOC-1175"
+        },
+        "intereses": [],
+        "historial": [
+          {
+            "fecha": "2026-02-09",
+            "genero": "Memorias",
+            "libro": {
+              "titulo": "Una vida en la huerta",
+              "autor": "Salvador Gimeno",
+              "paginas": 352
+            }
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "nombre": "Daniel Roig",
+        "fechaNacimiento": "1993-06-21",
+        "carnet": {
+          "tipo": "Adulto",
+          "numero": "SOC-6290"
+        },
+        "intereses": ["viajes", "fotografia"],
+        "historial": [
+          {
+            "fecha": "2026-05-17",
+            "genero": "Viajes",
+            "libro": {
+              "titulo": "Rutas del interior",
+              "autor": "Hector mas",
+              "paginas": 208
+            }
+          },
+          {
+            "fecha": "2026-09-08",
+            "genero": "Fotografia",
+            "libro": {
+              "titulo": "la luz de la tarde",
+              "autor": "Beatriz Cano",
+              "paginas": 144
+            }
+          }
+        ]
+      }
+    ],
+    "prestamos": [
+      {
+        "id": 1,
+        "socioId": 2,
+        "bibliotecarioId": 1,
+        "fecha": "2026-10-14T11:20:00",
+        "devuelto": true,
+        "notas": null
+      },
+      {
+        "id": 2,
+        "socioId": 3,
+        "bibliotecarioId": 2,
+        "fecha": "2026-10-15T09::00",
+        "devuelto": false,
+        "notas": "Reserva de novedad"
+      },
+      {
+        "id": 3,
+        "socioId": 1,
+        "bibliotecarioId": 3,
+        "fecha": "2026-10-19T13:40:00",
+        "devuelto": true,
+        "notas": "Primera renovacion"
+      },
+      {
+        "id": 4,
+        "socioId": 3,
+        "bibliotecarioId": 1,
+        "fecha": "2026-10-16T17:30:00",
+        "devuelto": false,
+        "notas": null
+      },
+      {
+        "id": 5,
+        "socioId": 2,
+        "bibliotecarioId": 2,
+        "fecha": "2026-10-22T10:10:00",
+        "devuelto": true,
+        "notas": "Devuelto con retraso"
+      }
+    ]
+  },
+  "respuestas": {
+    "rutaDato": "biblioteca.socios[1].historial[0]",
+    "comoFiltrar": "porque el id de bibliotecario esta relacionado con prestamos con su id entoces seria buscar por ejemplo por id 1 entoces saldrian todos los prestamos que a hecho el bibliotecario con el id 1",
+    "sinDocumento": [1],
+    "erroresDetectados": [
+      "en socioId el tipo de dato es un string no un entero",
+      "en la linea 5 False esta en mayuscula cuando deberia ser false sin la mayuscula",
+      "en la ultima linea hay una coma en json cuando ya no se va a escribir mas json no se pone coma osea en la ultima linea no se pone coma",
+      "En bibliotecarioId no tiene comillas dobles en json siempre tiene que tener "
+    ]
+  }
+}

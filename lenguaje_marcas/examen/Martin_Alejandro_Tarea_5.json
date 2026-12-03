@@ -1,0 +1,10 @@
+{
+  "registroCorregido": {
+    "id": 6,
+    "socioId": 1,
+    "bibliotecarioId": 2,
+    "fecha": "2026-10-24T16:30:00",
+    "devuelto": false,
+    "notas": "Solicita ampliar el plazo"
+  }
+}
